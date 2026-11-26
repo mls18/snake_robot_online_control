@@ -322,7 +322,7 @@ for i = 1:N_sim
 
 
         % Estimate new friction coefficients from CoM velocity history
-        [cn_nom_u, ct_nom_u] = updateNominal(x_a, u_bar, vt(k_gc:k_gc+mu), ...
+        [cn_nom_u, ct_nom_u] = updateNominal(x_a, u_bar, vt(k_gc:k_gc+mu-1), ...
             ct_nom, cn_nom, 1, l, Ts, N);
 
 
